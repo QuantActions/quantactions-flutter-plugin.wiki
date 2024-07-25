@@ -9,5 +9,5 @@
 
 
 ## iOS
-[iOS_ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3464&t=9zsP6hjCFYUHEFlx-0)
+[iOS_ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3464&t=9zsP6hjCFYUHEFlx-0)<br>
 [iOS_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3462&t=9zsP6hjCFYUHEFlx-0)
