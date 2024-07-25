@@ -17,5 +17,5 @@ Sleep: 7 days<br>
 [Android_Missing permission(s)](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3474&t=9zsP6hjCFYUHEFlx-0)
 
 ## Battery Optimization on Android
-https://github.com/QuantActions/quantactions-android-sdk.wiki.git
+https://github.com/QuantActions/quantactions-android-sdk/wiki/Battery-Optimization
 
