@@ -1,31 +1,31 @@
-Sleep
-https://strapi.qavm2.quantactions.com/metrics?name=sleep&_locale=en
+Sleep<br>
+https://strapi.qavm2.quantactions.com/metrics?name=sleep&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=sleep&_locale=de
 
-Sleep duration
-https://strapi.qavm2.quantactions.com/metrics?name=sleep_summary&_locale=en
+Sleep duration<br>
+https://strapi.qavm2.quantactions.com/metrics?name=sleep_summary&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=sleep_summary&_locale=de
 
-Cognitive Fitness
-https://strapi.qavm2.quantactions.com/metrics?name=cognitive&_locale=en
+Cognitive Fitness<br>
+https://strapi.qavm2.quantactions.com/metrics?name=cognitive&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=cognitive&_locale=de
 
-Action time
-https://strapi.qavm2.quantactions.com/metrics?name=action&_locale=en
+Action time<br>
+https://strapi.qavm2.quantactions.com/metrics?name=action&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=action&_locale=de
 
-Social Engagement (Android)
-https://strapi.qavm2.quantactions.com/metrics?name=social&_locale=en
+Social Engagement (Android)<br>
+https://strapi.qavm2.quantactions.com/metrics?name=social&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=social&_locale=de
 
-Social Writing Engagement (iOS)
-https://strapi.qavm2.quantactions.com/metrics?name=social_iOS&_locale=en
+Social Writing Engagement (iOS)<br>
+https://strapi.qavm2.quantactions.com/metrics?name=social_iOS&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=social_iOS&_locale=de
 
-Screen Time (Android)
-https://strapi.qavm2.quantactions.com/metrics?name=screen_time_aggregate&_locale=en
+Screen Time (Android)<br>
+https://strapi.qavm2.quantactions.com/metrics?name=screen_time_aggregate&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=screen_time_aggregate&_locale=de
 
-Screen Time (iOS)
-https://strapi.qavm2.quantactions.com/metrics?name=screen_time_aggregate_iOS&_locale=en
+Screen Time (iOS)<br>
+https://strapi.qavm2.quantactions.com/metrics?name=screen_time_aggregate_iOS&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=screen_time_aggregate_iOS&_locale=de
