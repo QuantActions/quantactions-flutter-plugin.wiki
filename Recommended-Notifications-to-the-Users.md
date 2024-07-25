@@ -1,5 +1,5 @@
 ## ETA of first metrics has passed
-Sometimes cog. fitness and sleep metrics need a little bit more time in case there is not enough data generated or if the person has a very irregular sleep pattern to begin with.<br>
+Sometimes cog. fitness and sleep metrics need a little bit more time in case there is not enough data generated or if the person has a very irregular sleep pattern to begin with.<br><br>
 The ETAs for the metrics are:<br>
 Social (Writing) Engagement: 2 days<br>
 Cognitive Fitness: 4 days<br>
