@@ -2,6 +2,9 @@
 https://strapi.qavm2.quantactions.com/metrics?name=sleep&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=sleep&_locale=de
 
+#### Why can it be useful to track sleep quality?
+Measuring sleep quality can help identify underlying factors that affect a person’s sleep. It can also be useful in identifying sleep patterns (good or bad) over a period and highlighting potential sleep issues that may be present. In addition, it can be used to track progress over time in improving sleep habits and overall quality of sleep.
+
 ### Sleep duration<br>
 https://strapi.qavm2.quantactions.com/metrics?name=sleep_summary&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=sleep_summary&_locale=de
@@ -9,6 +12,9 @@ https://strapi.qavm2.quantactions.com/metrics?name=sleep_summary&_locale=de
 ### Cognitive Fitness<br>
 https://strapi.qavm2.quantactions.com/metrics?name=cognitive&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=cognitive&_locale=de
+
+#### Why can it be useful to measure cognitive fitness?<br>
+Cognitive impairments go hand in hand with many mental health problems such as chronic stress, fatigue or burnout. Chronic stress, for example, often negatively affects key cognitive functions such as memory, reaction times, attention span, and concentration skills. It is also likely that high stress levels lead to fluctuations in cognitive performance. Detection of subtle changes in cognitive performance serves as an objective feedback tool and can support in early detection of conditions that affect cognitive performance. In addition, daily habit formation also begins with awareness of factors that influence each other. Objective feedback helps to understand which behaviors (e.g. physical exercises, yoga courses, etc.) are likely to have positive effects and which are not, so that appropriate adjustments can be made.
 
 ### Action time<br>
 https://strapi.qavm2.quantactions.com/metrics?name=action&_locale=en<br>
@@ -33,10 +39,4 @@ https://strapi.qavm2.quantactions.com/metrics?name=screen_time_aggregate&_locale
 ### Screen Time (iOS)<br>
 https://strapi.qavm2.quantactions.com/metrics?name=screen_time_aggregate_iOS&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=screen_time_aggregate_iOS&_locale=de
-
-### Why can it be useful to measure cognitive fitness?<br>
-Cognitive impairments go hand in hand with many mental health problems such as chronic stress, fatigue or burnout. Chronic stress, for example, often negatively affects key cognitive functions such as memory, reaction times, attention span, and concentration skills. It is also likely that high stress levels lead to fluctuations in cognitive performance. Detection of subtle changes in cognitive performance serves as an objective feedback tool and can support in early detection of conditions that affect cognitive performance. In addition, daily habit formation also begins with awareness of factors that influence each other. Objective feedback helps to understand which behaviors (e.g. physical exercises, yoga courses, etc.) are likely to have positive effects and which are not, so that appropriate adjustments can be made.
-
-### Why can it be useful to track sleep quality?
-Measuring sleep quality can help identify underlying factors that affect a person’s sleep. It can also be useful in identifying sleep patterns (good or bad) over a period and highlighting potential sleep issues that may be present. In addition, it can be used to track progress over time in improving sleep habits and overall quality of sleep.
 
