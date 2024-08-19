@@ -1,4 +1,4 @@
-## ETA of first metrics has passed
+### ETA of first metrics has passed
 Sometimes cog. fitness and sleep metrics need a little bit more time in case there is not enough data generated or if the person has a very irregular sleep pattern to begin with.<br><br>
 The ETAs for the metrics are:<br>
 Social (Writing) Engagement: 2 days<br>
@@ -8,17 +8,17 @@ Sleep: 7 days<br>
 [Android_ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3432&t=9zsP6hjCFYUHEFlx-0) <br>
 [iOS_ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3464&t=9zsP6hjCFYUHEFlx-0)<br>
 
-## To low phone/keyboard usage to compute scores
+### To low phone/keyboard usage to compute scores
 [Android_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3434&t=9zsP6hjCFYUHEFlx-0)<br>
 [iOS_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3462&t=9zsP6hjCFYUHEFlx-0)
 
-### How much does the users need to use their phone for the service to work?
+#### How much does the users need to use their phone for the service to work?
 Regular phone usage is sufficient to pick up the data to run our analysis. In fact, we encourage limited screen time as part of a healthy and balanced lifestyle.
 
-## Other conditions that do not allow scores to be calculated
+### Other conditions that do not allow scores to be calculated
 [Android_Missing permission(s)](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3474&t=9zsP6hjCFYUHEFlx-0)<br>
 [Android & iOS_Paused data collection](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3476&t=9zsP6hjCFYUHEFlx-0)<br>
 
-## Battery Optimization on Android
+### Battery Optimization on Android
 https://github.com/QuantActions/quantactions-android-sdk/wiki/Battery-Optimization
 
