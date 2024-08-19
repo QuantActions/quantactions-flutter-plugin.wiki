@@ -11,7 +11,7 @@ Sleep: 7 days<br>
 ---
 
 ### Too low phone/keyboard usage to compute scores
-After day 1 of implementation, <100 taps per day are considered as too low phone/keyboard usage to compute scores<br>
+After day 1 of implementation, <100 taps per day are considered as too low phone/keyboard usage to compute scores.<br>
 [Android notification](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3434&t=9zsP6hjCFYUHEFlx-0)<br>
 [iOS notification](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3462&t=9zsP6hjCFYUHEFlx-0)
 
