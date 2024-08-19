@@ -11,9 +11,10 @@ Sleep: 7 days<br>
 ---
 
 ### Too low phone/keyboard usage to compute scores
+After day 1 of implementation, <100 taps per day are considered as too low phone/keyboard usage to compute scores<br>
 [Android](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3434&t=9zsP6hjCFYUHEFlx-0)<br>
 [iOS](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3462&t=9zsP6hjCFYUHEFlx-0)
-After day 1 of implementation, <100 taps per day are considered as too low phone/keyboard usage to compute scores
+
 
 #### How much does the users need to use their phone for the service to work?
 Regular phone usage is sufficient to pick up the data to run our analysis. In fact, we encourage limited screen time as part of a healthy and balanced lifestyle.
