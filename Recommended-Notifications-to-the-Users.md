@@ -12,6 +12,9 @@ Sleep: 7 days<br>
 [Android_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3434&t=9zsP6hjCFYUHEFlx-0)<br>
 [iOS_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3462&t=9zsP6hjCFYUHEFlx-0)
 
+### How much does the users need to use their phone for the service to work?
+Regular phone usage is sufficient to pick up the data to run our analysis. In fact, we encourage limited screen time as part of a healthy and balanced lifestyle.
+
 ## Other conditions that do not allow scores to be calculated
 [Android_Missing permission(s)](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3474&t=9zsP6hjCFYUHEFlx-0)<br>
 [Android & iOS_Paused data collection](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3476&t=9zsP6hjCFYUHEFlx-0)<br>
