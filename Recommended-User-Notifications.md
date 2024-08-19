@@ -7,7 +7,9 @@ Sometimes cog. fitness and sleep metrics need a little bit more time in case the
 Social (Writing) Engagement: 2 days<br>
 Cognitive Fitness: 4 days<br>
 Sleep: 7 days<br>
+
 ---
+
 ### To low phone/keyboard usage to compute scores
 [Android_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3434&t=9zsP6hjCFYUHEFlx-0)<br>
 [iOS_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3462&t=9zsP6hjCFYUHEFlx-0)
@@ -21,11 +23,15 @@ For each score, we provide a range that indicates how accurate our score estimat
 
 #### How much does the users need to use their phone for the service to work?
 Regular phone usage is sufficient to pick up the data to run our analysis. In fact, we encourage limited screen time as part of a healthy and balanced lifestyle.
+
 ---
+
 ### Other conditions that do not allow scores to be calculated
 [Android_Missing permission(s)](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3474&t=9zsP6hjCFYUHEFlx-0)<br>
 [Android & iOS_Paused data collection](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3476&t=9zsP6hjCFYUHEFlx-0)<br>
+
 ---
+
 ### Battery Optimization on Android
 [Go to our Android Wiki](https://github.com/QuantActions/quantactions-android-sdk/wiki/Battery-Optimization)
 
