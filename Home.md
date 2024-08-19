@@ -1,4 +1,4 @@
-**Welcome to the QuantActions Plugin wiki!**
+**Welcome to the QuantActions Plugin Wiki!**
 
 While this information is stored in the flutter plugin repo, it is general enough as to be relevant for native implementations as well. In fact, the documentations of native iOS and Android SDK might point to pages in this wiki.
 
