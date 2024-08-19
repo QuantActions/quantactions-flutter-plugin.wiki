@@ -14,7 +14,7 @@ https://strapi.qavm2.quantactions.com/metrics?name=cognitive&_locale=de
 https://strapi.qavm2.quantactions.com/metrics?name=action&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=action&_locale=de
 
-## Behavioural age<br>
+## Behavioural Age<br>
 https://strapi.qavm2.quantactions.com/metrics?name=age&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=age&_locale=de
 
