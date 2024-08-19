@@ -14,4 +14,5 @@ Finally you can have a look at the [technical data](https://github.com/QuantActi
 <br>
 <br>
 <br>
-If you don't fine what you are looking for, please don't hesitate to contact us at support@quantactions.com. We are happy to help.
+If you don't fine what you are looking for, please don't hesitate to contact us at support@quantactions.com.<br>
+We are happy to help.
