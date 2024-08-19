@@ -1,6 +1,6 @@
 ### ETA of first metrics has passed
-[Android: ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3432&t=9zsP6hjCFYUHEFlx-0) <br>
-[iOS: ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3464&t=9zsP6hjCFYUHEFlx-0)
+[Android](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3432&t=9zsP6hjCFYUHEFlx-0) 
+[iOS](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3464&t=9zsP6hjCFYUHEFlx-0)
 #### Why can the metric arrival time be delayed?
 Sometimes cog. fitness and sleep metrics need a little bit more time in case there is not enough data generated or if the person has a very irregular sleep pattern to begin with.<br>
 #### ETAs for the metrics
