@@ -12,4 +12,6 @@ Next, you can inform the users on what metrics they are going to receive and how
 
 Finally you can have a look at the [technical data](https://github.com/QuantActions/quantactions-flutter-plugin/wiki/Metrics-Descriptions) to have a better view on the impact of the SDK on you and your users.
 
+
+
 If you don't fine what you are looking for, please don't hesitate to contact us at support@quantactions.com. We are happy to help.
