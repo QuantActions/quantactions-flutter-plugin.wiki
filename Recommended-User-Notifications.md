@@ -14,7 +14,6 @@ Sleep: 7 days<br>
 [Android_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3434&t=9zsP6hjCFYUHEFlx-0)<br>
 [iOS_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3462&t=9zsP6hjCFYUHEFlx-0)
 
----
 
 #### Why are no scores delivered on certain days?
 For each score, we provide a range that indicates how accurate our score estimate is (Confidence Interval). This typically depends on the intensity of the user’s phone use. For certain phone/keyboard usage patterns, we don’t get enough data to make a reasonably accurate calculation. On such days, we don’t provide a score. The score will be computed once the users start using their phone/keyboard regularly again.
