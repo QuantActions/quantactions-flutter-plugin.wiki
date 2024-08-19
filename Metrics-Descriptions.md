@@ -14,6 +14,10 @@ https://strapi.qavm2.quantactions.com/metrics?name=cognitive&_locale=de
 https://strapi.qavm2.quantactions.com/metrics?name=action&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=action&_locale=de
 
+## Behavioural age<br>
+https://strapi.qavm2.quantactions.com/metrics?name=age&_locale=en<br>
+https://strapi.qavm2.quantactions.com/metrics?name=age&_locale=de
+
 ## Social Engagement (Android)<br>
 https://strapi.qavm2.quantactions.com/metrics?name=social&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=social&_locale=de
