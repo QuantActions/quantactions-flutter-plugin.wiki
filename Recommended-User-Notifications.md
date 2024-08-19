@@ -1,6 +1,6 @@
 ### ETA of first metrics has passed
-[Android_ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3432&t=9zsP6hjCFYUHEFlx-0) <br>
-[iOS_ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3464&t=9zsP6hjCFYUHEFlx-0)
+[Android: ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3432&t=9zsP6hjCFYUHEFlx-0) <br>
+[iOS: ETA passed](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3464&t=9zsP6hjCFYUHEFlx-0)
 #### Why can the metric arrival time be delayed?
 Sometimes cog. fitness and sleep metrics need a little bit more time in case there is not enough data generated or if the person has a very irregular sleep pattern to begin with.<br>
 #### ETAs for the metrics
@@ -11,8 +11,8 @@ Sleep: 7 days<br>
 ---
 
 ### To low phone/keyboard usage to compute scores
-[Android_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3434&t=9zsP6hjCFYUHEFlx-0)<br>
-[iOS_<100 taps per day, after day 1](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3462&t=9zsP6hjCFYUHEFlx-0)
+[Android: <100 taps per day, after day 1 of implementation](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3434&t=9zsP6hjCFYUHEFlx-0)<br>
+[iOS: <100 taps per day, after day 1 of implementation](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3462&t=9zsP6hjCFYUHEFlx-0)
 
 
 #### Why are no scores delivered on certain days?
@@ -24,11 +24,11 @@ Regular phone usage is sufficient to pick up the data to run our analysis. In fa
 ---
 
 ### Other conditions that do not allow scores to be calculated
-[Android_Missing permission(s)](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3474&t=9zsP6hjCFYUHEFlx-0)<br>
-[Android & iOS_Paused data collection](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3476&t=9zsP6hjCFYUHEFlx-0)<br>
+[Android: Missing permission(s)](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3474&t=9zsP6hjCFYUHEFlx-0)<br>
+[Android & iOS: Paused data collection](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3476&t=9zsP6hjCFYUHEFlx-0)<br>
 
 ---
 
 ### Battery Optimization on Android
-[Go to our Android Wiki](https://github.com/QuantActions/quantactions-android-sdk/wiki/Battery-Optimization)
+[See our Wiki for Android-specific questions](https://github.com/QuantActions/quantactions-android-sdk/wiki/Battery-Optimization)
 
