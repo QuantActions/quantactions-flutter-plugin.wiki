@@ -3,7 +3,8 @@ https://strapi.qavm2.quantactions.com/metrics?name=sleep&_locale=en<br>
 https://strapi.qavm2.quantactions.com/metrics?name=sleep&_locale=de
 
 #### Why can it be useful to track sleep quality?
-Measuring sleep quality can help identify underlying factors that affect a person’s sleep. It can also be useful in identifying sleep patterns (good or bad) over a period and highlighting potential sleep issues that may be present. In addition, it can be used to track progress over time in improving sleep habits and overall quality of sleep.
+Measuring sleep quality can help identify underlying factors that affect a person’s sleep. It can also be useful in identifying sleep patterns (good or bad) over a period and highlighting potential sleep issues that may be present.<br>
+In addition, it can be used to track progress over time in improving sleep habits and overall quality of sleep.
 
 ### Sleep duration<br>
 https://strapi.qavm2.quantactions.com/metrics?name=sleep_summary&_locale=en<br>
