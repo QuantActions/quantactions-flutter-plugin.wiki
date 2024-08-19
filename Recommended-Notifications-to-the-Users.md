@@ -4,7 +4,8 @@
 
 #### Why can the metric arrival time be delayed?
 Sometimes cog. fitness and sleep metrics need a little bit more time in case there is not enough data generated or if the person has a very irregular sleep pattern to begin with.<br><br>
-The ETAs for the metrics are:<br>
+
+#### ETAs for the metrics<br>
 Social (Writing) Engagement: 2 days<br>
 Cognitive Fitness: 4 days<br>
 Sleep: 7 days<br>
