@@ -7,6 +7,7 @@ Sometimes cog. fitness and sleep metrics need a little bit more time in case the
 Social (Writing) Engagement: 2 days<br>
 Cognitive Fitness: 4 days<br>
 Sleep: 7 days<br>
+Behavioral age: 21 days<br>
 
 ---
 
