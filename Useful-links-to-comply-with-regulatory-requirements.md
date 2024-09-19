@@ -22,7 +22,7 @@ _From Google Play FAQ: What does "user perceptible" mean? User perceptible means
 Personal and sensitive user data includes, but isn't limited to, personally identifiable information, financial and payment information, authentication information, phonebook, contacts, [device location](https://developer.android.com/training/location), SMS and call-related data, [health data](https://support.google.com/googleplay/android-developer/answer/10787469#type-health-info&zippy=data-types), [Health Connect](https://support.google.com/googleplay/android-developer/answer/9888170#ahp) data, **inventory of other apps on the device**, microphone, camera, and other sensitive device or usage data.<br/>
 
 In cases where your app’s access, collection, use, or sharing of **personal and sensitive user data** may **not be within the reasonable expectation of the user** of the product or feature in question (for example, if data collection occurs in the background when the user is not engaging with your app), you must meet the following requirements:<br/>
-## Prominent disclosure: <br/>
+## Prominent disclosure <br/>
 You must provide an in-app disclosure of your data access, collection, use, and sharing.<br/>
 The in-app disclosure:<br/>
 •	Must be within the app itself, not only in the app description or on a website;<br/>
@@ -31,7 +31,7 @@ The in-app disclosure:<br/>
 •	Must explain how the data will be used and/or shared;<br/>
 •	Cannot only be placed in a privacy policy or terms of service; and<br/>
 •	Cannot be included with other disclosures unrelated to personal and sensitive user data collection.<br/>
-## Consent and runtime permissions: <br/>
+## Consent and runtime permissions <br/>
 Requests for in-app user consent and runtime permission requests must be immediately preceded by an in-app disclosure that meets the requirement of this policy. <br/>
 The app's request for consent:<br/>
 •	Must present the consent dialog clearly and unambiguously;<br/>
