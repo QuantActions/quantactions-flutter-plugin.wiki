@@ -1,10 +1,13 @@
-This page offers a collection of useful links and brief summaries to assist you in navigating key regulatory requirements. While these resources aim to assist with compliance efforts, they are not exhaustive. You remain fully responsible for ensuring your app complies with all applicable laws and regulations. No guarantees are made regarding the completeness or accuracy of the information provided.
+This page offers a collection of useful links and brief summaries to assist you in navigating key regulatory requirements. While these resources aim to assist with compliance efforts, they are not exhaustive. You remain fully responsible for ensuring your app complies with all applicable laws and regulations. No guarantees are made regarding the completeness or accuracy of the information provided.<br/>
+<br/>
+The section Foreground service is relevant because the QA SDK uses the foreground type 'health,' and the section Personal and sensitive data is important because the inventory of other apps on the device, which is collected by the QA SDK, also counts as sensitive data.
 
 # Health Apps
 [Health app categories and additional information - Play Console Help (google.com)](https://support.google.com/googleplay/android-developer/answer/13996367) <br/>
 [Health Content and Services - Play Console Help (google.com)](https://support.google.com/googleplay/android-developer/answer/12261419?sjid=16455253245599904610-EU) <br/>
 
 # Foreground service
+This section is relevant because the QA SDK uses the foreground type 'health'.<br/>
 [Understanding foreground service and full-screen intent requirements - Play Console Help (google.com)](https://support.google.com/googleplay/android-developer/answer/13392821?hl=en)<br/>
 
 With the exceptions of systemExempted and shortService foreground service types, apps are only allowed to declare a foreground service permission if the use:
@@ -17,6 +20,7 @@ _From Google Play FAQ: What does "user perceptible" mean? User perceptible means
 <br/>
 
 # Personal and sensitive data
+This section is relevant because the **inventory of other apps on the device**, which is collected by the QA SDK, counts as sensitive data.<br/>
 [User Data - Play Console Help (google.com)](https://support.google.com/googleplay/android-developer/answer/10144311?visit_id=638623363999169498-3223923956&rd=1)<br/>
 
 Personal and sensitive user data includes, but isn't limited to, personally identifiable information, financial and payment information, authentication information, phonebook, contacts, [device location](https://developer.android.com/training/location), SMS and call-related data, [health data](https://support.google.com/googleplay/android-developer/answer/10787469#type-health-info&zippy=data-types), [Health Connect](https://support.google.com/googleplay/android-developer/answer/9888170#ahp) data, **inventory of other apps on the device**, microphone, camera, and other sensitive device or usage data.<br/>
