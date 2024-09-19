@@ -1,6 +1,6 @@
 This page offers a collection of useful links and brief summaries to assist you in navigating key regulatory requirements. While these resources aim to assist with compliance efforts, they are not exhaustive. You remain fully responsible for ensuring your app complies with all applicable laws and regulations. No guarantees are made regarding the completeness or accuracy of the information provided.<br/>
 <br/>
-The section [Foreground service](#-foreground-service) is relevant because the QA SDK uses the foreground type 'health' to run data collection, and the section Personal and sensitive data is important because the inventory of other apps on the device, which is collected by the QA SDK, also counts as sensitive data.
+The section [Foreground service](#foreground-service) is relevant because the QA SDK uses the foreground type 'health' to run data collection, and the section Personal and sensitive data is important because the inventory of other apps on the device, which is collected by the QA SDK, also counts as sensitive data.
 
 # Health Apps
 [Health app categories and additional information - Play Console Help (google.com)](https://support.google.com/googleplay/android-developer/answer/13996367) <br/>
