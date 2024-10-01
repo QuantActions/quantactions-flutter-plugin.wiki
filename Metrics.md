@@ -1,4 +1,4 @@
-## Estimated Time or Arrival (ETA)
+## Estimated Time of Arrival (ETA)
 
 Each metric has a different ETA, its value in days can be retrieved from the SDK (e.g. Metric.cognitiveFitness.eta)
 
