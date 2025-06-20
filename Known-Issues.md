@@ -1,15 +1,15 @@
 This is a collection of known integration issues and how to solve them
 
-# [iOS] Conflict between the QuantActions keyboard extension and flavors in iOS
+## [iOS] Conflict between the QuantActions keyboard extension and flavors in iOS
 
 Thanks to the people at [YOUTH](https://www.youth-healthtech.com/) that found the solution to this issue.
 This text has been adapted from the original [post](https://youthai.notion.site/BrainAware-Keyboard-Integration-Technical-Challenges-Resolution-Report-2105a55c73d7804ab9dde6e21c33bf73?pvs=143)
 
-## 🧠 Overview
+### 🧠 Overview
 
 This document outlines the challenges faced during the integration of the **QuantActions Keyboard** into our iOS project built using Flutter, highlights the root cause of the issue, describes temporary and final solutions, and proposes a cleaner and more maintainable architecture moving forward.
 
-## ❗ Problem Statement
+### ❗ Problem Statement
 
 While integrating the **QuantActions Keyboard** module into our iOS Flutter project, the following error consistently occurred during the build process:
 
@@ -19,7 +19,7 @@ While integrating the **QuantActions Keyboard** module into our iOS Flutter proj
 
 This error prevents the successful compilation of the app whenever the QuantActions Keyboard target is added.
 
-## 🔧 Temporary Workaround
+### 🔧 Temporary Workaround
 
 To bypass the error temporarily, the following steps were taken:
 
@@ -37,15 +37,15 @@ To bypass the error temporarily, the following steps were taken:
 7. Run `pod install`.
 8. Build and run the app again.
 
-## ⚠️ Drawback
+### ⚠️ Drawback
 
 This workaround is **not persistent**. Once `flutter clean` is executed, the same `'Flutter/Flutter.h' not found` error resurfaces. This requires repeating the entire workaround every time, which is inefficient and error-prone for production workflows.
 
-## 🔍 Investigation & Reengineering
+### 🔍 Investigation & Reengineering
 
 A deep investigation into the issue revealed that the root cause was related to our **flavor-based configuration architecture**. Here's what we uncovered:
 
-### Our Previous Setup
+#### Our Previous Setup
 
 - We implemented Flutter flavors using:
     - Separate `.xcconfig` files per flavor
@@ -56,16 +56,16 @@ A deep investigation into the issue revealed that the root cause was related to 
     - 21 `.entitlements` files
 - Each file had to be manually linked to specific targets and build phases in Xcode.
 
-### Problems Caused
+#### Problems Caused
 
 - **Complexity**: The flavor-specific setup introduced unnecessary complexity, duplication, and confusion.
 - **Inconsistency**: The `Keyboard Extension` target sometimes failed to resolve the correct header paths due to inconsistently linked `.xcconfig` or `.entitlements` files.
 - **Fragile Build Phases**: Extra logic added in the build phases made it harder to debug and maintain the build pipeline.
 - **Header Resolution Failures**: Even with the correct search paths defined, the compiler sometimes failed to locate `Flutter/Flutter.h`, especially when switching between flavors.
 
-## ✅ Final Solution
+### ✅ Final Solution
 
-### Simplification Strategy
+#### Simplification Strategy
 
 To resolve the issue sustainably, we **restructured and simplified** our flavor implementation:
 
@@ -77,13 +77,13 @@ To resolve the issue sustainably, we **restructured and simplified** our flavor 
     - Simplified Podfile and target definitions
     - Cleaned up target dependencies and header search paths
 
-### Key Learnings
+#### Key Learnings
 
 - Using a large number of flavor-specific config files is **not scalable** for complex targets like QuantActions Keyboard Extension.
 - Keeping the architecture simple not only resolves header lookup issues but also improves maintainability.
 - It's better to drive flavor differentiation through Dart-level configurations and only fall back to native-level configuration when absolutely required.
 
-## 🔚 Conclusion
+### 🔚 Conclusion
 
 The `'Flutter/Flutter.h' file not found` error was a **symptom** of a deeper architectural problem in our flavor implementation. By simplifying the structure and avoiding over-configuration in the native layer, we achieved:
 
@@ -91,7 +91,7 @@ The `'Flutter/Flutter.h' file not found` error was a **symptom** of a deeper arc
 - Faster and more reliable builds
 - Significantly reduced configuration overhead
 
-## 📌 Recommendations
+### 📌 Recommendations
 
 1. Avoid duplicating native config files per flavor unless absolutely required.
 2. Use runtime Dart-level configurations for flavor differences.
