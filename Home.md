@@ -10,4 +10,6 @@ For a smooth data collection and reliable metrics, sometimes it might be necessa
 
 Next, you can inform the users on what metrics they are going to receive and how to interpret them. Have a look a the [metrics' descriptions](https://github.com/QuantActions/quantactions-flutter-plugin/wiki/Metrics-Descriptions) and how you can pull this up-to-date material directly into your app.
 
-Finally you can have a look at the [technical data](https://github.com/QuantActions/quantactions-flutter-plugin/wiki/Metrics-Descriptions) to have a better view on the impact of the SDK on you and your users.
+You can have a look at the [technical data](https://github.com/QuantActions/quantactions-flutter-plugin/wiki/Metrics-Descriptions) to have a better view on the impact of the SDK on you and your users.
+
+In case you encounter any issues refer to [known issue](https://github.com/QuantActions/quantactions-flutter-plugin/wiki/Known-Issues) for pointers to possible solution. If the problem persist feel free to create an issue in the repo.
